@@ -19,7 +19,7 @@ pipeline {
             steps {
                 sh '''
                     set -e
-                    dotnet restore JavaWebAppDotNet.sln
+                    dotnet restore JavaWebAppDotNet.slnx
                     dotnet test tests/WebApp.Tests/WebApp.Tests.csproj --no-restore --configuration Release
                 '''
             }
