@@ -1,0 +1,61 @@
+﻿@{
+    var title = ViewData["Title"] as string ?? "Hello Docker";
+    var msg = ViewData["Msg"] as string ?? "";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>.NET + ASP.NET Core MVC</title>
+    <link href="~/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/hello.css" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container">
+        <div class="navbar-header">
+            <a class="navbar-brand" href="~/">Project Name</a>
+        </div>
+    </div>
+</nav>
+
+<div class="jumbotron">
+    <div class="container">
+        <h1>@title</h1>
+        <p>
+            @if (!string.IsNullOrEmpty(msg))
+            {
+                <text>Hello @msg</text>
+            }
+            else
+            {
+                <text>Welcome Welcome!</text>
+            }
+        </p>
+        <p>
+            <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
+        </p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-8">
+            <h2>Welcome To Mithun Technologies, Marathahalli, Banglore.</h2>
+                <h3>Contact @@ +91-8296242028 ,+91-9980923226</h3>
+        </div>
+    </div>
+
+    <hr />
+    <footer>
+        <p>&copy; Mithun Technologies 2019</p>
+    </footer>
+</div>
+
+<script src="~/js/hello.js"></script>
+<script src="~/js/bootstrap.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+</body>
+</html>
