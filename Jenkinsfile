@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/YOUR_DOTNET_REPO.git'
+                    url: 'https://github.com/hamaraff/JavaWebAppDotNet.git'
             }
         }
 
