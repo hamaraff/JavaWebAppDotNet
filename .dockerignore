@@ -4,7 +4,6 @@
 **/.idea
 **/bin/
 **/obj/
-publish/
 tests/
 *.user
 *.suo
